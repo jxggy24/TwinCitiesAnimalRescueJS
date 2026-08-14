@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <title>Twin Cities Animal Rescue | Volunteer or Foster</title>
+</head>
+<body>
+  <header>
+    <img class="site-logo" src="rescue-logo_c.png" alt="Twin Cities Animal Rescue logo">
+    <h1>Volunteer or Foster With Us</h1>
+    <p>Your time, home, and experience can help an animal find hope.</p>
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">How We Help</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Volunteer or Foster</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Start a Conversation</h2>
+      <p>Complete this form to tell us how you would like to help. A rescue coordinator will review your message and follow up with next steps.</p>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Your contact information</legend>
+          <p>
+            <label for="name">Full name:</label>
+            <input type="text" id="name" name="name" required minlength="2" autocomplete="name">
+          </p>
+          <p>
+            <label for="email">Email address:</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your interests and availability</legend>
+          <p>
+            <label for="interest">I am interested in:</label>
+            <select id="interest" name="interest" required>
+              <option value="">Select one</option>
+              <option value="volunteer">Volunteering</option>
+              <option value="foster">Fostering</option>
+              <option value="adoption-information">Adoption information</option>
+              <option value="donate-partner">Donating or partnering</option>
+            </select>
+          </p>
+          <p>
+            <label for="availability">Typical availability:</label>
+            <select id="availability" name="availability" required>
+              <option value="">Select one</option>
+              <option value="weekday-mornings">Weekday mornings</option>
+              <option value="weekday-evenings">Weekday evenings</option>
+              <option value="weekends">Weekends</option>
+              <option value="varies">My schedule varies</option>
+            </select>
+          </p>
+          <p>
+            <label for="experience">Experience with pets:</label>
+            <textarea id="experience" name="experience" rows="4" required minlength="10" placeholder="Tell us about your experience with animals."></textarea>
+          </p>
+          <p>
+            <label for="message">Short message:</label>
+            <textarea id="message" name="message" rows="5" required minlength="10" placeholder="Share anything else you would like us to know."></textarea>
+          </p>
+        </fieldset>
+
+        <p><button type="submit">Send My Interest</button></p>
+      </form>
+    </section>
+
+    <section>
+      <h2>Service Area and Office Hours</h2>
+      <p>We coordinate rescue support throughout Minneapolis, Saint Paul, and surrounding Twin Cities communities.</p>
+      <p>Office hours: Monday through Friday, 9:00 a.m. to 5:00 p.m. Central Time. Foster and animal-care appointments are scheduled in advance.</p>
+      <p>For urgent animal-safety concerns, contact your local animal-control or emergency veterinary service.</p>
+    </section>
+
+    <section>
+      <h2>Featured Community Moment</h2>
+      <picture>
+        <source media="(min-width: 800px)" srcset="rescue-feature-large_c.png">
+        <img src="rescue-feature-small_c.png" alt="Volunteers and a rescued dog gathered at a Twin Cities adoption event">
+      </picture>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Twin Cities Animal Rescue. Thank you for being part of the rescue community.</p>
+  </footer>
+</body>
+</html>
