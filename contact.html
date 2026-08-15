@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
   <title>Twin Cities Animal Rescue | Volunteer or Foster</title>
 </head>
 <body>
@@ -25,16 +26,18 @@
     <section>
       <h2>Start a Conversation</h2>
       <p>Complete this form to tell us how you would like to help. A rescue coordinator will review your message and follow up with next steps.</p>
-      <form action="#" method="post">
+      <form id="interest-form" action="#" method="post" novalidate>
         <fieldset>
           <legend>Your contact information</legend>
           <p>
             <label for="name">Full name:</label>
-            <input type="text" id="name" name="name" required minlength="2" autocomplete="name">
+            <input type="text" id="name" name="name" required minlength="2" autocomplete="name" aria-describedby="name-error">
+            <span id="name-error" class="field-error" role="alert"></span>
           </p>
           <p>
             <label for="email">Email address:</label>
-            <input type="email" id="email" name="email" required autocomplete="email">
+            <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-error">
+            <span id="email-error" class="field-error" role="alert"></span>
           </p>
         </fieldset>
 
@@ -62,15 +65,19 @@
           </p>
           <p>
             <label for="experience">Experience with pets:</label>
-            <textarea id="experience" name="experience" rows="4" required minlength="10" placeholder="Tell us about your experience with animals."></textarea>
+            <textarea id="experience" name="experience" rows="4" required minlength="10" placeholder="Tell us about your experience with animals." aria-describedby="experience-error"></textarea>
+            <span id="experience-error" class="field-error" role="alert"></span>
           </p>
           <p>
             <label for="message">Short message:</label>
-            <textarea id="message" name="message" rows="5" required minlength="10" placeholder="Share anything else you would like us to know."></textarea>
+            <textarea id="message" name="message" rows="5" required minlength="10" placeholder="Share anything else you would like us to know." aria-describedby="message-error"></textarea>
+            <span id="message-error" class="field-error" role="alert"></span>
           </p>
         </fieldset>
 
         <p><button type="submit">Send My Interest</button></p>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        <p id="contact-storage-note" class="storage-note"></p>
       </form>
     </section>
 
