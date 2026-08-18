@@ -279,3 +279,72 @@ footer p {
     grid-column: 1 / -1;
   }
 }
+
+/* Touchstone 4 interactive feature and validation styles */
+#help-choice {
+  margin-bottom: 0.75rem;
+}
+
+#help-button,
+.role-buttons button {
+  margin: 0.35rem 0.35rem 0.35rem 0;
+}
+
+.role-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+}
+
+.interactive-result {
+  margin-top: 1rem;
+  border-left: 0.35rem solid var(--turquoise);
+  background-color: var(--mist);
+  padding: 0.85rem 1rem;
+}
+
+.interactive-result h3 {
+  margin-top: 0;
+}
+
+.storage-note {
+  color: var(--turquoise-dark);
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+.field-error {
+  display: block;
+  min-height: 1.4em;
+  color: #a32020;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+input[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+  border: 2px solid #a32020;
+}
+
+.form-status {
+  border-radius: 0.35rem;
+  padding: 0.65rem;
+  font-weight: 700;
+}
+
+.error-status {
+  background-color: #fff0f0;
+  color: #8f1717;
+}
+
+.success-status {
+  background-color: var(--mist);
+  color: var(--turquoise-dark);
+}
+
+audio {
+  display: block;
+  width: min(100%, 32rem);
+  margin: 1rem auto;
+}

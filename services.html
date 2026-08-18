@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
   <title>Twin Cities Animal Rescue | How We Help</title>
 </head>
 <body>
@@ -22,6 +23,22 @@
   </header>
 
   <main>
+    <section id="help-finder">
+      <h2>Find Your Best Way to Help</h2>
+      <p>Choose the kind of support you are considering, and we will suggest a useful next step.</p>
+      <label for="help-choice">I am interested in:</label>
+      <select id="help-choice">
+        <option value="">Choose an interest</option>
+        <option value="adopt">Adoption</option>
+        <option value="foster">Fostering</option>
+        <option value="volunteer">Volunteering</option>
+        <option value="donate">Donating or partnering</option>
+      </select>
+      <button id="help-button" type="button">Show My Next Step</button>
+      <div id="help-result" class="interactive-result" role="status" aria-live="polite" hidden></div>
+      <p id="saved-choice-note" class="storage-note"></p>
+    </section>
+
     <section>
       <h2>Adoption Process</h2>
       <ol>
@@ -41,6 +58,13 @@
 
     <section>
       <h2>Volunteer Roles</h2>
+      <div class="role-buttons" aria-label="Volunteer role details">
+        <button type="button" data-role="enrichment">Animal Enrichment</button>
+        <button type="button" data-role="transport">Transport Support</button>
+        <button type="button" data-role="events">Community Events</button>
+        <button type="button" data-role="administrative">Administrative Support</button>
+      </div>
+      <p id="role-result" class="interactive-result" role="status" aria-live="polite" hidden></p>
       <dl>
         <dt>Animal Enrichment</dt>
         <dd>Help with walks, play, socialization, and calm interaction under staff guidance.</dd>
